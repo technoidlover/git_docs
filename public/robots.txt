@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://gitlearn.edu/sitemap.xml
+
+# Disallow admin areas
+Disallow: /admin/
+Disallow: /app/
+Disallow: /includes/
+
+# Allow important pages
+Allow: /git-docs
+Allow: /support
+Allow: /ext-quick
+Allow: /ext-fix
+
+# Crawl-delay
+Crawl-delay: 1
